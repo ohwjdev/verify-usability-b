@@ -5,6 +5,41 @@
 		"version": "2.0-2025-03-09"
 	},
 	"detected": "2026-12-23",
+	"instruments": [
+		{
+			"id": "i2",
+			"name": "Voice",
+			"abbr": "",
+			"grand": false,
+			"parts": [],
+			"staves": [
+				{
+					"id": "i2-1",
+					"parts": []
+				}
+			],
+			"added": 1
+		},
+		{
+			"id": "i1",
+			"name": "Piano",
+			"abbr": "",
+			"grand": true,
+			"parts": [],
+			"staves": [
+				{
+					"id": "i1-1",
+					"parts": []
+				},
+				{
+					"id": "i1-2",
+					"parts": []
+				}
+			]
+		}
+	],
+	"groups": [],
+	"instrumentsFixed": true,
 	"pages": [
 		{
 			"image": "../img/01.jpg",
@@ -117,85 +152,108 @@
 					"ulx": 472,
 					"uly": 396,
 					"lrx": 2576,
-					"lry": 510
+					"lry": 510,
+					"staff": "i1-1"
 				},
 				{
 					"ulx": 481,
 					"uly": 608,
 					"lrx": 2575,
-					"lry": 726
+					"lry": 726,
+					"staff": "i1-2"
 				},
 				{
 					"ulx": 220,
 					"uly": 848,
 					"lrx": 2576,
-					"lry": 965
+					"lry": 965,
+					"staff": "i2-1"
 				},
 				{
 					"ulx": 208,
 					"uly": 1104,
 					"lrx": 2573,
-					"lry": 1220
+					"lry": 1220,
+					"staff": "i1-1"
 				},
 				{
 					"ulx": 208,
 					"uly": 1332,
 					"lrx": 2575,
-					"lry": 1448
+					"lry": 1448,
+					"staff": "i1-2"
 				},
 				{
 					"ulx": 203,
 					"uly": 1552,
 					"lrx": 2578,
-					"lry": 1669
+					"lry": 1669,
+					"staff": "i2-1",
+					"byPlace": true
 				},
 				{
 					"ulx": 203,
 					"uly": 1825,
 					"lrx": 2575,
-					"lry": 1941
+					"lry": 1941,
+					"staff": "i1-1",
+					"byPlace": true
 				},
 				{
 					"ulx": 203,
 					"uly": 2057,
 					"lrx": 2576,
-					"lry": 2175
+					"lry": 2175,
+					"staff": "i1-2",
+					"byPlace": true
 				},
 				{
 					"ulx": 202,
 					"uly": 2288,
 					"lrx": 2576,
-					"lry": 2404
+					"lry": 2404,
+					"staff": "i2-1",
+					"byPlace": true
 				},
 				{
 					"ulx": 203,
 					"uly": 2554,
 					"lrx": 2575,
-					"lry": 2668
+					"lry": 2668,
+					"staff": "i1-1",
+					"byPlace": true
 				},
 				{
 					"ulx": 202,
 					"uly": 2792,
 					"lrx": 2575,
-					"lry": 2908
+					"lry": 2908,
+					"staff": "i1-2",
+					"byPlace": true
 				},
 				{
 					"ulx": 200,
 					"uly": 3001,
 					"lrx": 2572,
-					"lry": 3119
+					"lry": 3119,
+					"staff": "i2-1",
+					"byPlace": true
 				},
 				{
 					"ulx": 199,
 					"uly": 3258,
 					"lrx": 2575,
-					"lry": 3374
+					"lry": 3374,
+					"staff": "i1-1",
+					"byPlace": true
 				},
 				{
 					"ulx": 200,
 					"uly": 3489,
 					"lrx": 2575,
-					"lry": 3605
+					"lry": 3605,
+					"staff": "i1-2",
+					"byPlace": true
 				}
 			],
 			"grandstaves": [
@@ -366,91 +424,121 @@
 					"ulx": 171,
 					"uly": 209,
 					"lrx": 2547,
-					"lry": 327
+					"lry": 327,
+					"staff": "i2-1",
+					"byPlace": true
 				},
 				{
 					"ulx": 171,
 					"uly": 462,
 					"lrx": 2546,
-					"lry": 576
+					"lry": 576,
+					"staff": "i1-1",
+					"byPlace": true
 				},
 				{
 					"ulx": 171,
 					"uly": 671,
 					"lrx": 2546,
-					"lry": 786
+					"lry": 786,
+					"staff": "i1-2",
+					"byPlace": true
 				},
 				{
 					"ulx": 169,
 					"uly": 881,
 					"lrx": 2541,
-					"lry": 998
+					"lry": 998,
+					"staff": "i2-1",
+					"byPlace": true
 				},
 				{
 					"ulx": 169,
 					"uly": 1132,
 					"lrx": 2541,
-					"lry": 1249
+					"lry": 1249,
+					"staff": "i1-1",
+					"byPlace": true
 				},
 				{
 					"ulx": 171,
 					"uly": 1346,
 					"lrx": 2541,
-					"lry": 1460
+					"lry": 1460,
+					"staff": "i1-2",
+					"byPlace": true
 				},
 				{
 					"ulx": 171,
 					"uly": 1566,
 					"lrx": 2541,
-					"lry": 1682
+					"lry": 1682,
+					"staff": "i2-1",
+					"byPlace": true
 				},
 				{
 					"ulx": 172,
 					"uly": 1818,
 					"lrx": 2542,
-					"lry": 1932
+					"lry": 1932,
+					"staff": "i1-1",
+					"byPlace": true
 				},
 				{
 					"ulx": 172,
 					"uly": 2038,
 					"lrx": 2541,
-					"lry": 2157
+					"lry": 2157,
+					"staff": "i1-2",
+					"byPlace": true
 				},
 				{
 					"ulx": 179,
 					"uly": 2255,
 					"lrx": 2542,
-					"lry": 2373
+					"lry": 2373,
+					"staff": "i2-1",
+					"byPlace": true
 				},
 				{
 					"ulx": 179,
 					"uly": 2502,
 					"lrx": 2539,
-					"lry": 2618
+					"lry": 2618,
+					"staff": "i1-1",
+					"byPlace": true
 				},
 				{
 					"ulx": 182,
 					"uly": 2716,
 					"lrx": 2539,
-					"lry": 2832
+					"lry": 2832,
+					"staff": "i1-2",
+					"byPlace": true
 				},
 				{
 					"ulx": 179,
 					"uly": 2957,
 					"lrx": 2541,
-					"lry": 3072
+					"lry": 3072,
+					"staff": "i2-1",
+					"byPlace": true
 				},
 				{
 					"ulx": 179,
 					"uly": 3196,
 					"lrx": 2538,
-					"lry": 3310
+					"lry": 3310,
+					"staff": "i1-1",
+					"byPlace": true
 				},
 				{
 					"ulx": 180,
 					"uly": 3426,
 					"lrx": 2538,
-					"lry": 3543
+					"lry": 3543,
+					"staff": "i1-2",
+					"byPlace": true
 				}
 			],
 			"grandstaves": [
