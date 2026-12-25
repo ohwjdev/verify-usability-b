@@ -80,6 +80,14 @@
                <p>Name the staves (P0004)</p>
             </changeDesc>
          </change>
+         <change n="6" isodate="2026-12-25">
+            <respStmt>
+               <persName auth="GitHub" codedval="297915765">ohwjdev</persName>
+            </respStmt>
+            <changeDesc>
+               <p>Set the score definition (P0006)</p>
+            </changeDesc>
+         </change>
       </revisionDesc>
    </meiHead>
    <music xml:id="music-1">
