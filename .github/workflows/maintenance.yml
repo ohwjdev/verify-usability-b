@@ -20,4 +20,4 @@ permissions:
 
 jobs:
   run:
-    uses: lets-encode/lets-encode/.github/workflows/campaign.yml@main
+    uses: lets-encode/lets-encode/.github/workflows/campaign.yml@develop
