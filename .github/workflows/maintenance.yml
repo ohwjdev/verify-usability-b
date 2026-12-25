@@ -1,0 +1,23 @@
+name: Campaign maintenance
+
+# The clean-up of the campaign: releases expired claims and processes pull
+# requests whose own run failed or never started. It calls the same campaign
+# workflow as caller.yml; the workflow's concurrency group for runs without a
+# pull request holds across both files, so one clean-up runs at a time.
+#
+# GitHub disables this file after 60 days without activity in the repository.
+# caller.yml goes on answering pull requests then, and starts the clean-up on
+# workflow_dispatch.
+on:
+  schedule:
+    - cron: '23 * * * *' # hourly; GitHub may delay a scheduled run by hours
+  workflow_dispatch: {} # started by hand or by the app
+
+# A called workflow can use at most the permissions its caller grants.
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  run:
+    uses: lets-encode/lets-encode/.github/workflows/campaign.yml@main
