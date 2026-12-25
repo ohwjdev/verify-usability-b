@@ -29,3 +29,4 @@ timestamp,task_id,subtask_id,user_id,action,outcome,detail,command,version,input
 2026-12-25T11:29:16.943Z,P0005,,297915765,resolve_comment,accepted,comment,campaign.resolveComment,1,"{""comment_id"":""20deba21""}",27
 2026-12-25T11:29:53.584Z,P0006,,297915765,release_encoding,accepted,,campaign.abandon,1,"{""task_id"":""P0006"",""subtask_id"":""""}",28
 2026-12-25T12:23:08.689Z,P0006,,297915765,claim_encoding,accepted,,campaign.claimTask,1,"{""task_id"":""P0006""}",29
+2026-12-25T12:23:49.625Z,P0006,,297915765,release_encoding,accepted,,campaign.abandon,1,"{""task_id"":""P0006"",""subtask_id"":""""}",30
