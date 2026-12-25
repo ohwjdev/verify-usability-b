@@ -1,16 +1,20 @@
 name: Campaign automation
 
-# Forwards every event to the campaign workflow in lets-encode/lets-encode,
-# which reads the `automation:` block of config.yaml and runs the coordinator.
+# Forwards every pull request to the campaign workflow in
+# lets-encode/lets-encode, which reads the `automation:` block of config.yaml
+# and runs the coordinator. The scheduled clean-up is in maintenance.yml:
+# GitHub disables a workflow file with a schedule, and with it the file's other
+# events, after 60 days without activity in the repository. This file therefore
+# has no schedule.
 on:
   pull_request_target:
     # No paths filter: an encoding completed without changes has no changed
     # file, and the coordinator identifies an operation by its command
     # envelope and head branch, leaving any other pull request alone.
     types: [opened, reopened, synchronize, ready_for_review]
-  schedule:
-    - cron: '0 * * * *' # fallback cleanup; claims also reap expired locks lazily
-  workflow_dispatch: {} # manual reaper run (e.g. from the app)
+  # The clean-up started by hand or by the app, also while GitHub has
+  # maintenance.yml disabled.
+  workflow_dispatch: {}
 
 # A called workflow can use at most the permissions its caller grants.
 permissions:
@@ -19,4 +23,4 @@ permissions:
 
 jobs:
   run:
-    uses: lets-encode/lets-encode/.github/workflows/campaign.yml@develop
+    uses: lets-encode/lets-encode/.github/workflows/campaign.yml@main
