@@ -1,4 +1,4 @@
 comment_id,task_id,subtask_id,kind,page,measure_start,measure_end,author_id,timestamp,resolved,parent_id,body,fragment
 e563779e,,,comment,,,,297915765,2026-12-23T17:35:39Z,,,verify fix-campaign 2026-12-23,
 20deba21,P0005,,comment,,,,297915765,2026-12-25T11:16:27Z,true,,"Test of the restart, 2026-12-25",
-ddd6d913,P0006,S0001,fail,1,1,,297915765,2026-12-25T13:42:47.557Z,,,"Staff 3 (Piano), clef: Test of the request from the score, nothing to change.",
+ddd6d913,P0006,S0001,fail,1,1,,297915765,2026-12-25T13:42:47.557Z,true,,"Staff 3 (Piano), clef: Test of the request from the score, nothing to change.",
